@@ -1,1 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FE-UI — Frontend UI Explorations</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #0f1115;
+      color: #f3f4f6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.25rem;
+    }
+    .wrapper { max-width: 680px; width: 100%; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+    p.subtitle { color: #9ca3af; margin-bottom: 2rem; font-size: 0.95rem; }
+    .project-list { display: grid; gap: 1rem; }
+    .project-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      color: inherit;
+      background: #171a21;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 1.25rem 1.5rem;
+      border-radius: 14px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .project-item:hover {
+      border-color: #38bdf8;
+      transform: translateY(-2px);
+    }
+    .project-item h2 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+    .project-item span { font-size: 0.85rem; color: #9ca3af; }
+    .arrow { font-size: 1.25rem; color: #38bdf8; }
+  </style>
+</head>
+<body>
+  <main class="wrapper">
+    <h1>FE-UI Explorations</h1>
+    <p class="subtitle">Eksplorasi tata letak antarmuka modern dengan HTML5 & CSS3 murni.</p>
 
+    <div class="project-list">
+      <a href="./01-bento-profile/index.html" class="project-item">
+        <div>
+          <h2>01. DevBento Developer Profile</h2>
+          <span>Dark Mode • Modular Bento Grid • CSS Variables</span>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+
+      <a href="./02-ruangkala-studio/index.html" class="project-item">
+        <div>
+          <h2>02. RuangKala Architecture Studio</h2>
+          <span>Warm Editorial • Sticky Blur Navbar • Pure CSS Art</span>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
